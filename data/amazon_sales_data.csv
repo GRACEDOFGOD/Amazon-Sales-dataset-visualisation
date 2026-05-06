@@ -1,0 +1,201 @@
+Order ID,Date,Product,Category,Unit Price,Quantity,Total Revenue,Region,City,Customer Name,Payment Method,Order Status
+AMZ-1001,2024-01-05,Wireless Earbuds Pro,Electronics,49.99,3,149.97,North America,New York,James Wilson,Credit Card,Completed
+AMZ-1002,2024-01-07,Organic Green Tea Set,Grocery,24.99,5,124.95,Europe,London,Emma Thompson,PayPal,Completed
+AMZ-1003,2024-01-08,Running Shoes Ultra,Clothing,89.99,2,179.98,Asia,Tokyo,Yuki Tanaka,Debit Card,Completed
+AMZ-1004,2024-01-10,Smart Watch Series 5,Electronics,199.99,1,199.99,North America,Los Angeles,Sarah Johnson,Credit Card,Completed
+AMZ-1005,2024-01-12,Yoga Mat Premium,Sports,34.99,4,139.96,Europe,Berlin,Hans Mueller,PayPal,Completed
+AMZ-1006,2024-01-14,Bluetooth Speaker,Electronics,59.99,2,119.98,Asia,Mumbai,Raj Patel,UPI,Completed
+AMZ-1007,2024-01-15,Stainless Steel Bottle,Home & Kitchen,19.99,6,119.94,North America,Chicago,Mike Davis,Credit Card,Completed
+AMZ-1008,2024-01-17,Laptop Stand Adjustable,Electronics,45.99,3,137.97,Europe,Paris,Claire Dubois,Credit Card,Completed
+AMZ-1009,2024-01-19,Face Moisturizer SPF30,Beauty,29.99,4,119.96,Asia,Seoul,Min-Jun Kim,Debit Card,Cancelled
+AMZ-1010,2024-01-20,Camping Tent 4-Person,Sports,149.99,1,149.99,North America,Denver,Tom Anderson,Credit Card,Completed
+AMZ-1011,2024-01-22,Wireless Mouse Ergonomic,Electronics,29.99,5,149.95,Africa,Lagos,Chidi Okafor,Debit Card,Completed
+AMZ-1012,2024-01-24,Protein Powder Vanilla,Grocery,39.99,3,119.97,South America,São Paulo,Lucas Silva,Credit Card,Completed
+AMZ-1013,2024-01-25,Denim Jacket Classic,Clothing,69.99,2,139.98,Europe,Madrid,Carlos Garcia,PayPal,Completed
+AMZ-1014,2024-01-27,Air Purifier HEPA,Home & Kitchen,129.99,1,129.99,North America,Seattle,Jennifer Lee,Credit Card,Completed
+AMZ-1015,2024-01-29,Resistance Bands Set,Sports,24.99,6,149.94,Asia,Singapore,Wei Lin,PayPal,Completed
+AMZ-1016,2024-02-01,Smartphone Case Leather,Electronics,19.99,8,159.92,North America,Houston,David Brown,Credit Card,Completed
+AMZ-1017,2024-02-03,Organic Coffee Beans,Grocery,34.99,4,139.96,Europe,Rome,Marco Rossi,Debit Card,Completed
+AMZ-1018,2024-02-05,Winter Jacket Thermal,Clothing,119.99,2,239.98,Asia,Beijing,Li Wei,Credit Card,Completed
+AMZ-1019,2024-02-07,Robot Vacuum Cleaner,Home & Kitchen,249.99,1,249.99,North America,San Francisco,Alex Chen,Credit Card,Completed
+AMZ-1020,2024-02-09,Lipstick Set Matte,Beauty,44.99,3,134.97,Europe,Amsterdam,Sophie Van den Berg,PayPal,Completed
+AMZ-1021,2024-02-11,Basketball Official,Sports,29.99,4,119.96,Africa,Nairobi,Samuel Mwangi,Debit Card,Completed
+AMZ-1022,2024-02-13,USB-C Hub 7-in-1,Electronics,39.99,5,199.95,North America,Boston,Ryan Murphy,Credit Card,Completed
+AMZ-1023,2024-02-15,Almond Milk Organic,Grocery,7.99,12,95.88,South America,Buenos Aires,Maria Rodriguez,Debit Card,Pending
+AMZ-1024,2024-02-17,Silk Scarf Designer,Clothing,54.99,3,164.97,Asia,Dubai,Fatima Al-Hassan,Credit Card,Completed
+AMZ-1025,2024-02-19,Essential Oil Diffuser,Home & Kitchen,34.99,4,139.96,Europe,Stockholm,Erik Johansson,PayPal,Completed
+AMZ-1026,2024-02-21,Sunscreen Lotion SPF50,Beauty,18.99,7,132.93,North America,Miami,Laura Martinez,Credit Card,Completed
+AMZ-1027,2024-02-23,Dumbbells Adjustable,Sports,79.99,2,159.98,Asia,Bangkok,Somchai Prasert,Debit Card,Completed
+AMZ-1028,2024-02-25,Mechanical Keyboard RGB,Electronics,89.99,2,179.98,Europe,Warsaw,Piotr Kowalski,Credit Card,Completed
+AMZ-1029,2024-02-27,Instant Noodles Pack,Grocery,12.99,10,129.90,Africa,Cairo,Ahmed Hassan,Debit Card,Completed
+AMZ-1030,2024-02-28,Sneakers Casual,Clothing,64.99,3,194.97,North America,Phoenix,Jessica Taylor,PayPal,Completed
+AMZ-1031,2024-03-02,Tablet 10-inch,Electronics,299.99,1,299.99,North America,Dallas,Robert Williams,Credit Card,Completed
+AMZ-1032,2024-03-04,Herbal Tea Collection,Grocery,19.99,6,119.94,Europe,Dublin,Liam O'Brien,PayPal,Completed
+AMZ-1033,2024-03-06,Leather Belt Premium,Clothing,39.99,4,159.96,Asia,Jakarta,Budi Santoso,Debit Card,Cancelled
+AMZ-1034,2024-03-08,Blender High-Speed,Home & Kitchen,79.99,2,159.98,South America,Lima,Rosa Flores,Credit Card,Completed
+AMZ-1035,2024-03-10,Hair Serum Argan Oil,Beauty,27.99,5,139.95,North America,Atlanta,Michelle Robinson,Credit Card,Completed
+AMZ-1036,2024-03-12,Yoga Block Set,Sports,14.99,8,119.92,Europe,Vienna,Anna Schmidt,Debit Card,Completed
+AMZ-1037,2024-03-14,Portable Charger 20000mAh,Electronics,35.99,4,143.96,Asia,Manila,Juan Santos,PayPal,Completed
+AMZ-1038,2024-03-16,Quinoa Organic,Grocery,14.99,7,104.93,Africa,Accra,Kwame Asante,Debit Card,Completed
+AMZ-1039,2024-03-18,Cotton T-Shirt Pack,Clothing,29.99,6,179.94,North America,Portland,Chris Evans,Credit Card,Completed
+AMZ-1040,2024-03-20,Smart LED Bulbs 4-Pack,Home & Kitchen,44.99,3,134.97,Europe,Helsinki,Mika Virtanen,PayPal,Completed
+AMZ-1041,2024-03-22,Foundation Cream,Beauty,36.99,4,147.96,Asia,Kuala Lumpur,Aisha Binti,Credit Card,Completed
+AMZ-1042,2024-03-24,Tennis Racket Pro,Sports,129.99,1,129.99,North America,Nashville,Kevin Wright,Debit Card,Completed
+AMZ-1043,2024-03-26,Noise Cancelling Headphones,Electronics,149.99,2,299.98,Europe,Copenhagen,Frederik Nielsen,Credit Card,Completed
+AMZ-1044,2024-03-28,Mixed Nuts Premium,Grocery,24.99,5,124.95,South America,Bogota,Diego Hernandez,Debit Card,Completed
+AMZ-1045,2024-03-30,Formal Shirt Slim Fit,Clothing,49.99,3,149.97,Asia,Delhi,Arjun Sharma,UPI,Completed
+AMZ-1046,2024-04-02,Coffee Maker Drip,Home & Kitchen,69.99,2,139.98,North America,Minneapolis,Karen White,Credit Card,Completed
+AMZ-1047,2024-04-04,Eye Cream Anti-Aging,Beauty,49.99,3,149.97,Europe,Lisbon,Ana Ferreira,PayPal,Completed
+AMZ-1048,2024-04-06,Bicycle Helmet,Sports,44.99,4,179.96,Africa,Cape Town,Thabo Molefe,Debit Card,Pending
+AMZ-1049,2024-04-08,Webcam HD 1080p,Electronics,54.99,3,164.97,North America,Columbus,Steven Harris,Credit Card,Completed
+AMZ-1050,2024-04-10,Olive Oil Extra Virgin,Grocery,16.99,8,135.92,Asia,Istanbul,Mehmet Yilmaz,Debit Card,Completed
+AMZ-1051,2024-04-12,Hoodie Fleece,Clothing,44.99,4,179.96,Europe,Brussels,Jan De Smet,Credit Card,Completed
+AMZ-1052,2024-04-14,Instant Pot 6-Quart,Home & Kitchen,89.99,2,179.98,North America,Charlotte,Amy Clark,Credit Card,Completed
+AMZ-1053,2024-04-16,Sheet Mask Variety Pack,Beauty,22.99,6,137.94,Asia,Taipei,Mei-Ling Chen,PayPal,Completed
+AMZ-1054,2024-04-18,Jump Rope Speed,Sports,12.99,10,129.90,South America,Santiago,Pablo Morales,Debit Card,Completed
+AMZ-1055,2024-04-20,Gaming Mouse Wireless,Electronics,69.99,3,209.97,North America,Detroit,Brandon King,Credit Card,Completed
+AMZ-1056,2024-04-22,Granola Bars Organic,Grocery,9.99,15,149.85,Europe,Zurich,Lukas Brunner,Debit Card,Completed
+AMZ-1057,2024-04-24,Linen Pants,Clothing,59.99,2,119.98,Asia,Ho Chi Minh,Tran Van Hoa,Credit Card,Cancelled
+AMZ-1058,2024-04-26,Toaster 4-Slice,Home & Kitchen,49.99,3,149.97,Africa,Dar es Salaam,Amina Juma,Debit Card,Completed
+AMZ-1059,2024-04-28,Perfume Eau de Toilette,Beauty,74.99,2,149.98,North America,Las Vegas,Nicole Adams,Credit Card,Completed
+AMZ-1060,2024-04-30,Foam Roller Massage,Sports,19.99,7,139.93,Europe,Oslo,Lars Hanssen,PayPal,Completed
+AMZ-1061,2024-05-02,Monitor 27-inch 4K,Electronics,349.99,1,349.99,North America,Austin,Tyler Reed,Credit Card,Completed
+AMZ-1062,2024-05-04,Peanut Butter Natural,Grocery,8.99,12,107.88,Asia,Dhaka,Rahim Khan,Debit Card,Completed
+AMZ-1063,2024-05-06,Polo Shirt Classic,Clothing,34.99,5,174.95,Europe,Prague,Jakub Novak,PayPal,Completed
+AMZ-1064,2024-05-08,Cast Iron Skillet,Home & Kitchen,39.99,3,119.97,South America,Quito,Isabella Reyes,Credit Card,Completed
+AMZ-1065,2024-05-10,Nail Polish Set,Beauty,19.99,8,159.92,North America,San Diego,Megan Scott,Debit Card,Completed
+AMZ-1066,2024-05-12,Soccer Ball Official,Sports,24.99,6,149.94,Africa,Kinshasa,Jean-Pierre Mbeki,Debit Card,Completed
+AMZ-1067,2024-05-14,Wireless Charger Pad,Electronics,24.99,7,174.93,Asia,Karachi,Ali Raza,UPI,Completed
+AMZ-1068,2024-05-16,Honey Raw Organic,Grocery,14.99,6,89.94,Europe,Budapest,Zoltan Nagy,Debit Card,Completed
+AMZ-1069,2024-05-18,Swim Shorts,Clothing,24.99,8,199.92,North America,Honolulu,Brandon Lee,Credit Card,Completed
+AMZ-1070,2024-05-20,Electric Kettle,Home & Kitchen,29.99,4,119.96,Asia,Colombo,Sanjay Fernando,PayPal,Completed
+AMZ-1071,2024-05-22,Body Lotion Shea,Beauty,15.99,9,143.91,Europe,Athens,Nikos Papadopoulos,Credit Card,Completed
+AMZ-1072,2024-05-24,Skateboard Complete,Sports,54.99,3,164.97,North America,Denver,Jake Morrison,Credit Card,Completed
+AMZ-1073,2024-05-26,SSD External 1TB,Electronics,79.99,2,159.98,South America,Caracas,Miguel Torres,Debit Card,Pending
+AMZ-1074,2024-05-28,Coconut Water Pack,Grocery,19.99,6,119.94,Africa,Abuja,Grace Eze,Debit Card,Completed
+AMZ-1075,2024-05-30,Dress Summer Floral,Clothing,54.99,3,164.97,Asia,Hanoi,Nguyen Thi Mai,Credit Card,Completed
+AMZ-1076,2024-06-01,Food Processor,Home & Kitchen,99.99,2,199.98,North America,Philadelphia,Mark Johnson,Credit Card,Completed
+AMZ-1077,2024-06-03,Vitamin C Serum,Beauty,32.99,4,131.96,Europe,Barcelona,Lucia Navarro,PayPal,Completed
+AMZ-1078,2024-06-05,Badminton Set,Sports,39.99,3,119.97,Asia,Dhaka,Kamal Hossain,Debit Card,Completed
+AMZ-1079,2024-06-07,Smart Plug WiFi 4-Pack,Electronics,29.99,5,149.95,North America,Raleigh,Daniel Foster,Credit Card,Completed
+AMZ-1080,2024-06-09,Dark Chocolate Organic,Grocery,6.99,14,97.86,Europe,Geneva,Pierre Laurent,Debit Card,Completed
+AMZ-1081,2024-06-11,Cargo Pants Tactical,Clothing,49.99,3,149.97,Africa,Johannesburg,Sipho Ndlovu,Debit Card,Completed
+AMZ-1082,2024-06-13,Pressure Cooker,Home & Kitchen,59.99,2,119.98,South America,Montevideo,Carlos Mendez,Credit Card,Completed
+AMZ-1083,2024-06-15,Makeup Brush Set,Beauty,28.99,5,144.95,North America,Orlando,Ashley Brown,PayPal,Completed
+AMZ-1084,2024-06-17,Golf Balls Premium,Sports,34.99,4,139.96,Asia,Osaka,Takeshi Yamamoto,Credit Card,Cancelled
+AMZ-1085,2024-06-19,HDMI Cable 4K 6ft,Electronics,12.99,10,129.90,Europe,Milan,Gianluca Bianchi,Debit Card,Completed
+AMZ-1086,2024-06-21,Dried Mango Slices,Grocery,11.99,8,95.92,North America,Kansas City,Patricia Moore,Credit Card,Completed
+AMZ-1087,2024-06-23,Raincoat Waterproof,Clothing,39.99,3,119.97,Asia,Chennai,Priya Natarajan,UPI,Completed
+AMZ-1088,2024-06-25,Dish Rack Stainless,Home & Kitchen,24.99,5,124.95,Africa,Addis Ababa,Tsegaye Hailu,Debit Card,Completed
+AMZ-1089,2024-06-27,Hand Cream Luxury,Beauty,22.99,6,137.94,Europe,Edinburgh,Fiona Campbell,PayPal,Completed
+AMZ-1090,2024-06-29,Fishing Rod Combo,Sports,69.99,2,139.98,North America,Tampa,Chris Walker,Credit Card,Completed
+AMZ-1091,2024-07-01,Power Strip Surge,Electronics,19.99,8,159.92,South America,Asuncion,Gabriela Benitez,Debit Card,Completed
+AMZ-1092,2024-07-03,Basmati Rice 5kg,Grocery,22.99,4,91.96,Asia,Lahore,Hassan Malik,Debit Card,Completed
+AMZ-1093,2024-07-05,Chino Shorts,Clothing,34.99,4,139.96,North America,Sacramento,Nathan Hill,Credit Card,Completed
+AMZ-1094,2024-07-07,Cutting Board Bamboo,Home & Kitchen,18.99,6,113.94,Europe,Bucharest,Andrei Popescu,Debit Card,Completed
+AMZ-1095,2024-07-09,Face Wash Gentle,Beauty,14.99,8,119.92,Africa,Tunis,Fatma Ben Ali,Debit Card,Completed
+AMZ-1096,2024-07-11,Swimming Goggles,Sports,16.99,7,118.93,Asia,Bali,Made Surya,PayPal,Completed
+AMZ-1097,2024-07-13,Ethernet Cable Cat6,Electronics,9.99,12,119.88,North America,Indianapolis,Amanda Green,Debit Card,Completed
+AMZ-1098,2024-07-15,Matcha Powder Premium,Grocery,29.99,3,89.97,Europe,Lyon,Camille Moreau,Credit Card,Pending
+AMZ-1099,2024-07-17,Windbreaker Jacket,Clothing,44.99,3,134.97,South America,Medellin,Andres Gomez,Credit Card,Completed
+AMZ-1100,2024-07-19,Microwave Oven,Home & Kitchen,109.99,1,109.99,North America,Memphis,Richard Lee,Credit Card,Completed
+AMZ-1101,2024-07-21,Dry Shampoo Spray,Beauty,12.99,9,116.91,Asia,Manila,Carmela Cruz,Debit Card,Completed
+AMZ-1102,2024-07-23,Boxing Gloves,Sports,44.99,3,134.97,Europe,Moscow,Dmitri Volkov,Credit Card,Completed
+AMZ-1103,2024-07-25,Desk Lamp LED,Electronics,32.99,4,131.96,Africa,Casablanca,Youssef El Amrani,Debit Card,Completed
+AMZ-1104,2024-07-27,Apple Cider Vinegar,Grocery,8.99,10,89.90,North America,Salt Lake City,Emily Parker,PayPal,Completed
+AMZ-1105,2024-07-29,Board Shorts Tropical,Clothing,29.99,5,149.95,Asia,Phuket,Krit Suwannapha,Credit Card,Completed
+AMZ-1106,2024-07-31,Stand Mixer,Home & Kitchen,199.99,1,199.99,Europe,Hamburg,Klaus Weber,Credit Card,Completed
+AMZ-1107,2024-08-02,Toner Pore Minimizing,Beauty,24.99,5,124.95,North America,Baltimore,Sandra White,Credit Card,Completed
+AMZ-1108,2024-08-04,Climbing Harness,Sports,59.99,2,119.98,South America,La Paz,Fernando Quispe,Debit Card,Cancelled
+AMZ-1109,2024-08-06,Wireless Keyboard Slim,Electronics,44.99,3,134.97,Asia,Kathmandu,Binod Thapa,PayPal,Completed
+AMZ-1110,2024-08-08,Chia Seeds Organic,Grocery,12.99,8,103.92,Europe,Tallinn,Mart Tamm,Debit Card,Completed
+AMZ-1111,2024-08-10,Fleece Vest,Clothing,39.99,3,119.97,North America,Pittsburgh,Gregory Adams,Credit Card,Completed
+AMZ-1112,2024-08-12,Vacuum Sealer,Home & Kitchen,44.99,3,134.97,Africa,Kigali,Emmanuel Uwimana,Debit Card,Completed
+AMZ-1113,2024-08-14,BB Cream Tinted,Beauty,18.99,7,132.93,Asia,Yangon,Zaw Win,Credit Card,Completed
+AMZ-1114,2024-08-16,Volleyball Official,Sports,22.99,5,114.95,Europe,Zagreb,Ivan Horvat,PayPal,Completed
+AMZ-1115,2024-08-18,USB Flash Drive 128GB,Electronics,14.99,9,134.91,North America,St. Louis,Diana Cooper,Credit Card,Completed
+AMZ-1116,2024-08-20,Trail Mix Premium,Grocery,15.99,7,111.93,South America,Brasilia,Andre Oliveira,Debit Card,Completed
+AMZ-1117,2024-08-22,Linen Shirt,Clothing,54.99,2,109.98,Asia,Kuala Lumpur,Harith Ibrahim,Credit Card,Completed
+AMZ-1118,2024-08-24,Water Filter Pitcher,Home & Kitchen,34.99,3,104.97,Europe,Manchester,Oliver Jones,PayPal,Completed
+AMZ-1119,2024-08-26,Micellar Water,Beauty,11.99,9,107.91,North America,Milwaukee,Laura Nelson,Debit Card,Completed
+AMZ-1120,2024-08-28,Ping Pong Set,Sports,29.99,4,119.96,Africa,Lusaka,Mwamba Chanda,Debit Card,Completed
+AMZ-1121,2024-09-01,Tablet Stylus Pen,Electronics,24.99,6,149.94,North America,Tucson,Scott Hall,Credit Card,Completed
+AMZ-1122,2024-09-03,Kombucha Variety Pack,Grocery,18.99,5,94.95,Europe,Dublin,Cian Murphy,PayPal,Completed
+AMZ-1123,2024-09-05,Cardigan Knit,Clothing,49.99,3,149.97,Asia,Chengdu,Zhang Mei,Credit Card,Completed
+AMZ-1124,2024-09-07,Bathroom Scale Digital,Home & Kitchen,24.99,5,124.95,South America,Curitiba,Marcos Costa,Debit Card,Pending
+AMZ-1125,2024-09-09,Lip Balm Set Natural,Beauty,9.99,12,119.88,North America,Louisville,Hannah Morgan,Credit Card,Completed
+AMZ-1126,2024-09-11,Kettlebell Cast Iron,Sports,34.99,4,139.96,Europe,Berlin,Max Richter,Debit Card,Completed
+AMZ-1127,2024-09-13,Phone Mount Car,Electronics,16.99,8,135.92,Africa,Kampala,David Okello,Debit Card,Completed
+AMZ-1128,2024-09-15,Maple Syrup Pure,Grocery,14.99,7,104.93,North America,Montreal,Jacques Tremblay,Credit Card,Completed
+AMZ-1129,2024-09-17,Puffer Jacket,Clothing,89.99,2,179.98,Asia,Ulaanbaatar,Batbold Erdene,Credit Card,Completed
+AMZ-1130,2024-09-19,Immersion Blender,Home & Kitchen,29.99,4,119.96,Europe,Lisbon,Pedro Santos,PayPal,Completed
+AMZ-1131,2024-09-21,Retinol Night Cream,Beauty,39.99,3,119.97,North America,Oklahoma City,Angela White,Credit Card,Completed
+AMZ-1132,2024-09-23,Rowing Machine,Sports,299.99,1,299.99,Asia,Seoul,Park Joon,Credit Card,Completed
+AMZ-1133,2024-09-25,Camera Tripod,Electronics,29.99,5,149.95,South America,Guayaquil,Valentina Lopez,Debit Card,Completed
+AMZ-1134,2024-09-27,Oatmeal Instant Pack,Grocery,6.99,14,97.86,Europe,Warsaw,Anna Lewandowska,Debit Card,Completed
+AMZ-1135,2024-09-29,Corduroy Pants,Clothing,44.99,3,134.97,North America,Richmond,Paul Cooper,PayPal,Completed
+AMZ-1136,2024-10-01,Slow Cooker 6-Qt,Home & Kitchen,54.99,2,109.98,Africa,Lusaka,Chisala Banda,Debit Card,Completed
+AMZ-1137,2024-10-03,Charcoal Face Mask,Beauty,16.99,7,118.93,Asia,Bangkok,Siriporn Chai,Credit Card,Completed
+AMZ-1138,2024-10-05,Ab Roller Wheel,Sports,17.99,6,107.94,North America,Cleveland,Tony Martinez,Credit Card,Completed
+AMZ-1139,2024-10-07,Monitor Arm Mount,Electronics,39.99,3,119.97,Europe,Munich,Sebastian Klein,Credit Card,Completed
+AMZ-1140,2024-10-09,Coconut Oil Organic,Grocery,11.99,9,107.91,South America,Rio de Janeiro,Fernanda Lima,Debit Card,Completed
+AMZ-1141,2024-10-11,Thermal Underwear Set,Clothing,34.99,4,139.96,Asia,Harbin,Wang Tao,Credit Card,Cancelled
+AMZ-1142,2024-10-13,Air Fryer Digital,Home & Kitchen,89.99,2,179.98,North America,Omaha,Christine Hall,Credit Card,Completed
+AMZ-1143,2024-10-15,Collagen Supplement,Beauty,44.99,3,134.97,Europe,Rome,Valentina Russo,PayPal,Completed
+AMZ-1144,2024-10-17,Resistance Loop Bands,Sports,14.99,8,119.92,Africa,Abidjan,Kouame Yao,Debit Card,Completed
+AMZ-1145,2024-10-19,Cable Management Kit,Electronics,18.99,7,132.93,North America,Charlotte,Sarah Mitchell,Debit Card,Completed
+AMZ-1146,2024-10-21,Almonds Raw 2lb,Grocery,17.99,6,107.94,Asia,Riyadh,Abdullah Al-Rashid,Credit Card,Completed
+AMZ-1147,2024-10-23,Peacoat Wool Blend,Clothing,129.99,1,129.99,Europe,London,William Clarke,Credit Card,Completed
+AMZ-1148,2024-10-25,Knife Set Chef,Home & Kitchen,69.99,2,139.98,South America,Santiago,Matias Gutierrez,Debit Card,Completed
+AMZ-1149,2024-10-27,Facial Roller Jade,Beauty,14.99,8,119.92,North America,San Antonio,Maria Garcia,PayPal,Completed
+AMZ-1150,2024-10-29,Exercise Ball 65cm,Sports,19.99,6,119.94,Asia,Pune,Suresh Deshmukh,UPI,Completed
+AMZ-1151,2024-11-01,Portable SSD 500GB,Electronics,69.99,3,209.97,North America,Portland,Jacob Ross,Credit Card,Completed
+AMZ-1152,2024-11-03,Turmeric Powder,Grocery,9.99,10,99.90,Europe,Amsterdam,Eva De Jong,Debit Card,Completed
+AMZ-1153,2024-11-05,Turtleneck Sweater,Clothing,59.99,2,119.98,Asia,Osaka,Haruki Watanabe,Credit Card,Completed
+AMZ-1154,2024-11-07,Rice Cooker,Home & Kitchen,49.99,3,149.97,Africa,Maputo,Carlos Machel,Debit Card,Completed
+AMZ-1155,2024-11-09,Hand Sanitizer Pack,Beauty,8.99,12,107.88,North America,Newark,Lisa Brown,Credit Card,Completed
+AMZ-1156,2024-11-11,Pull-Up Bar Door,Sports,29.99,4,119.96,South America,Cali,Alejandro Ramirez,Credit Card,Completed
+AMZ-1157,2024-11-13,Webcam Ring Light,Electronics,22.99,5,114.95,Europe,Helsinki,Mikko Laine,PayPal,Completed
+AMZ-1158,2024-11-15,Chamomile Tea Bags,Grocery,7.99,12,95.88,Asia,Colombo,Nimal Perera,Debit Card,Completed
+AMZ-1159,2024-11-17,Down Vest,Clothing,74.99,2,149.98,North America,Denver,Benjamin Stone,Credit Card,Completed
+AMZ-1160,2024-11-19,Soap Dispenser Auto,Home & Kitchen,22.99,5,114.95,Europe,Vilnius,Jonas Kazlauskas,Debit Card,Completed
+AMZ-1161,2024-11-21,Hair Oil Moroccan,Beauty,19.99,6,119.94,Africa,Dakar,Ousmane Diop,Debit Card,Completed
+AMZ-1162,2024-11-23,Yoga Wheel,Sports,24.99,5,124.95,North America,San Jose,Catherine Park,PayPal,Completed
+AMZ-1163,2024-11-25,Screen Protector Pack,Electronics,9.99,15,149.85,Asia,Taipei,Jason Huang,Credit Card,Completed
+AMZ-1164,2024-11-27,Cashew Butter,Grocery,13.99,6,83.94,South America,Recife,Bruno Cavalcanti,Debit Card,Completed
+AMZ-1165,2024-11-29,Blazer Casual,Clothing,89.99,2,179.98,Europe,Paris,Antoine Dupont,Credit Card,Completed
+AMZ-1166,2024-12-01,Egg Cooker Electric,Home & Kitchen,19.99,6,119.94,North America,Seattle,Karen Wilson,Credit Card,Completed
+AMZ-1167,2024-12-03,Mascara Waterproof,Beauty,14.99,9,134.91,Asia,Mumbai,Sneha Kapoor,UPI,Completed
+AMZ-1168,2024-12-05,Medicine Ball 10lb,Sports,29.99,4,119.96,Europe,Athens,Nikos Alexiou,Debit Card,Completed
+AMZ-1169,2024-12-07,Laptop Sleeve 15-inch,Electronics,24.99,5,124.95,Africa,Algiers,Yacine Boumediene,Debit Card,Completed
+AMZ-1170,2024-12-09,Dried Cranberries,Grocery,10.99,8,87.92,North America,Boise,Timothy Fox,Credit Card,Completed
+AMZ-1171,2024-12-11,Wool Scarf,Clothing,29.99,5,149.95,Asia,Almaty,Nursultan Kurmanbek,Credit Card,Pending
+AMZ-1172,2024-12-13,Wine Opener Electric,Home & Kitchen,24.99,4,99.96,South America,Mendoza,Lucia Moreno,PayPal,Completed
+AMZ-1173,2024-12-15,Exfoliating Scrub,Beauty,21.99,5,109.95,Europe,Valencia,Javier Ortiz,Credit Card,Completed
+AMZ-1174,2024-12-17,Speed Ladder Agility,Sports,19.99,6,119.94,North America,Charlotte,Mike Turner,Credit Card,Completed
+AMZ-1175,2024-12-19,Bluetooth Adapter,Electronics,14.99,8,119.92,Asia,Shenzhen,Liu Yang,Debit Card,Completed
+AMZ-1176,2024-12-21,Popcorn Kernels,Grocery,5.99,15,89.85,Europe,Krakow,Tomasz Wiśniewski,Debit Card,Completed
+AMZ-1177,2024-12-23,Holiday Sweater,Clothing,49.99,4,199.96,North America,New York,Emma Sullivan,Credit Card,Completed
+AMZ-1178,2024-12-25,Waffle Maker,Home & Kitchen,34.99,3,104.97,Africa,Nairobi,Wanjiku Njoroge,Debit Card,Completed
+AMZ-1179,2024-12-27,Gift Set Bath Luxury,Beauty,54.99,3,164.97,Asia,Tokyo,Sakura Aoki,Credit Card,Completed
+AMZ-1180,2024-12-29,Foam Pit Balls 100-Pack,Sports,14.99,8,119.92,South America,Panama City,Roberto Arias,Debit Card,Completed
+AMZ-1181,2024-12-31,Smart Power Strip,Electronics,34.99,4,139.96,North America,Las Vegas,Daniel Cruz,Credit Card,Completed
+AMZ-1182,2024-01-03,Energy Bars Assorted,Grocery,11.99,10,119.90,Europe,Riga,Janis Berzins,PayPal,Completed
+AMZ-1183,2024-02-14,Silk Pillowcase Set,Home & Kitchen,44.99,3,134.97,North America,San Francisco,Victoria Chen,Credit Card,Completed
+AMZ-1184,2024-03-15,Sport Sunglasses,Sports,34.99,4,139.96,Asia,Taipei,David Wang,Credit Card,Completed
+AMZ-1185,2024-04-25,Portable Speaker Mini,Electronics,39.99,3,119.97,Europe,Stockholm,Astrid Lindqvist,PayPal,Completed
+AMZ-1186,2024-05-15,Organic Pasta,Grocery,4.99,18,89.82,North America,Chicago,Roberto Sanchez,Debit Card,Completed
+AMZ-1187,2024-06-20,Maxi Dress,Clothing,64.99,2,129.98,Africa,Lagos,Ngozi Adichie,Debit Card,Cancelled
+AMZ-1188,2024-07-10,Desk Organizer,Home & Kitchen,19.99,6,119.94,South America,Lima,Carmen Valdez,Credit Card,Completed
+AMZ-1189,2024-08-15,Lip Gloss Set,Beauty,16.99,7,118.93,Asia,Singapore,Rachel Tan,PayPal,Completed
+AMZ-1190,2024-09-20,Hiking Boots,Sports,99.99,2,199.98,North America,Boulder,James Parker,Credit Card,Completed
+AMZ-1191,2024-10-10,Router WiFi 6,Electronics,129.99,1,129.99,Europe,Dublin,Sean O'Connell,Credit Card,Completed
+AMZ-1192,2024-11-15,Whey Protein Chocolate,Grocery,49.99,2,99.98,Asia,Delhi,Vikram Singh,UPI,Completed
+AMZ-1193,2024-12-10,Leather Gloves,Clothing,34.99,4,139.96,North America,Minneapolis,Chris Johnson,Credit Card,Completed
+AMZ-1194,2024-01-20,Humidifier Cool Mist,Home & Kitchen,39.99,3,119.97,Europe,Marseille,Julien Blanc,Debit Card,Completed
+AMZ-1195,2024-03-25,Concealer Palette,Beauty,27.99,4,111.96,South America,Buenos Aires,Florencia Diaz,PayPal,Completed
+AMZ-1196,2024-05-05,Compression Socks,Sports,14.99,8,119.92,Africa,Addis Ababa,Bekele Tadesse,Debit Card,Completed
+AMZ-1197,2024-07-15,Power Bank Solar,Electronics,49.99,3,149.97,North America,Phoenix,Derek Williams,Credit Card,Completed
+AMZ-1198,2024-09-10,Soy Sauce Premium,Grocery,7.99,10,79.90,Asia,Kyoto,Yuki Nakamura,Debit Card,Completed
+AMZ-1199,2024-11-20,Flannel Shirt,Clothing,44.99,3,134.97,Europe,Edinburgh,Andrew MacLeod,Credit Card,Completed
+AMZ-1200,2024-12-30,Chopstick Set Bamboo,Home & Kitchen,12.99,8,103.92,North America,Portland,Samantha Lee,PayPal,Completed
