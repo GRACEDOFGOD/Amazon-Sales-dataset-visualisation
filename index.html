@@ -981,6 +981,13 @@
         document.getElementById('loadingOverlay').classList.remove('active');
     }
 
+    // ==================== HTML ESCAPING ====================
+    function escapeHTML(str) {
+        const div = document.createElement('div');
+        div.textContent = String(str);
+        return div.innerHTML;
+    }
+
     // ==================== COLUMN DETECTION ====================
     function col(row, ...names) {
         for (const n of names) {
@@ -1678,15 +1685,15 @@
             const status = (r[cols.status] || '').toLowerCase();
             const statusClass = status === 'completed' ? 'completed' : status === 'cancelled' ? 'cancelled' : 'pending';
             return `<tr>
-                <td>${r[cols.orderId] || ''}</td>
-                <td>${r[cols.date] || ''}</td>
-                <td>${r[cols.product] || ''}</td>
-                <td>${r[cols.category] || ''}</td>
+                <td>${escapeHTML(r[cols.orderId] || '')}</td>
+                <td>${escapeHTML(r[cols.date] || '')}</td>
+                <td>${escapeHTML(r[cols.product] || '')}</td>
+                <td>${escapeHTML(r[cols.category] || '')}</td>
                 <td>$${(parseFloat(r[cols.unitPrice]) || 0).toFixed(2)}</td>
-                <td>${r[cols.quantity] || 0}</td>
+                <td>${parseInt(r[cols.quantity]) || 0}</td>
                 <td>$${(parseFloat(r[cols.revenue]) || 0).toFixed(2)}</td>
-                <td>${r[cols.region] || ''}</td>
-                <td><span class="status-badge ${statusClass}">${r[cols.status] || ''}</span></td>
+                <td>${escapeHTML(r[cols.region] || '')}</td>
+                <td><span class="status-badge ${statusClass}">${escapeHTML(r[cols.status] || '')}</span></td>
             </tr>`;
         }).join('');
 
